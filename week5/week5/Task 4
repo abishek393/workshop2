@@ -1,0 +1,55 @@
+namespace week5
+{
+    public abstract class VehicleTask4
+    {
+        public abstract void StartEngine();
+        public abstract void StopEngine();
+
+        public void Display()
+        {
+            Console.WriteLine("This is vehicle");
+        }
+    }
+
+    public class CarClass : VehicleTask4
+    {
+        public override void StartEngine()
+        {
+            Console.WriteLine("The car engine is starting");
+        }
+
+        public override void StopEngine()
+        {
+            Console.WriteLine("The car engine is stopping");
+        }
+    }
+
+    public class BikeClass : VehicleTask4
+    {
+        public override void StartEngine()
+        {
+            Console.WriteLine("The bike engine is starting");
+        }
+
+        public override void StopEngine()
+        {
+            Console.WriteLine("The bike engine is stopping");
+        }
+    }
+
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            CarClass car = new CarClass();
+            car.StartEngine();
+            car.StopEngine();
+            car.Display();
+
+            BikeClass bike = new BikeClass();
+            bike.StartEngine();
+            bike.StopEngine();
+            bike.Display();
+        }
+    }
+}
